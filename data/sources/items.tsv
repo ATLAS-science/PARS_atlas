@@ -1,0 +1,21 @@
+# One row per programme item of PARS. Read by tools/import_items.py.
+year	kind	title	people	source
+2010	session	Organizers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	talk	Organizing committee	Jörg Keller [organizer]#k/JorgKeller1	https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	session	Papers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	paper	Improving Bitonic Sorting by Wire Elimination	Moritz Mühlenthaler#79/9807;Rolf Wanka#w/RolfWanka	https://dblp.org/rec/conf/arcs/MuhlenthalerW10
+2010	paper	Parallel Join Processing on Graphics Processors for the Resource Description Framework	Juerg Senn#08/9807	https://dblp.org/rec/conf/arcs/Senn10
+2010	paper	Modeling Data Distribution for Two-Phase Flow Problems by Weighted Graphs	Oliver Fortmeier#22/8239;Timo Henrich#92/9805;H. Martin Bücker#88/5660	https://dblp.org/rec/conf/arcs/FortmeierHB10
+2010	paper	Distributed Vision Graph Update in Mobile Vision Networks	Michael Wittke#57/946;Jörg Hähner#49/4583	https://dblp.org/rec/conf/arcs/WittkeH10
+2010	paper	Routing Based on Evolved Agents	Patrick Ediger#67/6270;Rolf Hoffmann#53/666	https://dblp.org/rec/conf/arcs/EdigerH10
+2010	paper	A Block Device Driver for Parallel and Fault-tolerant Storage	Olof-Joachim Frahm#61/9806;Peter Sobe#28/1249	https://dblp.org/rec/conf/arcs/FrahmS10
+2010	paper	Concepts and Experiments for Optimizing Wide-Input Streaming CRC Circuits	Andreas C. Döring#62/6062	https://dblp.org/rec/conf/arcs/Doring10
+2010	paper	Operating System Processor Scheduler Design for Future Chip Multiprocessor	Thomas Canhao Xu#03/8405;Alexander Wei Yin#45/7646;Pasi Liljeberg#22/660;Hannu Tenhunen#68/5555	https://dblp.org/rec/conf/arcs/XuYLT10
+2010	paper	Evaluation and Refinement of a Tuning Tool for Grid Applications	Jörg Keller#k/JorgKeller1;Ngoc Khanh Nguyen#75/9806-2;Wolfram Schiffmann#s/WolframSchiffmann	https://dblp.org/rec/conf/arcs/KellerNS10
+2010	paper	Platform-independent modeling of explicitly parallel programs	Christoph W. Kessler#k/ChristophWKessler;Wladimir Schamai#09/8933;Peter Fritzson#f/PeterFritzson	https://dblp.org/rec/conf/arcs/KesslerSF10
+2010	paper	Delivering Guidance Information in Heterogeneous Systems	Fabian Nowak#43/6950;Mario Kicherer#64/607;Rainer Buchty#51/6463;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/NowakKBK10
+2010	paper	QPACE: Energy-Efficient High Performance Computing	Sebastian Rinke#93/9806;Hans Boettiger#33/9806;Benjamin Krill#18/7586	https://dblp.org/rec/conf/arcs/RinkeBK10
+2010	paper	High-Level Application Design for Hybrid Computing Systems	Volker Hampel#04/2167;Erik Maehle#57/4745	https://dblp.org/rec/conf/arcs/HampelM10
+2010	paper	A Hybrid Transport/Control Operation Triggered Architecture	Nico Moser#84/9806;Stefan Hauser#50/7963;Carsten Gremzow#41/2478	https://dblp.org/rec/conf/arcs/MoserHG10
+2010	paper	Structural Aware Quantitative Interprocedural Dataflow Analysis	Carsten Gremzow#41/2478;Nico Moser#84/9806	https://dblp.org/rec/conf/arcs/GremzowM10
+2010	paper	GPU-Based Parallel Signature Scanning and Hash Generation	Bernhard Fechner#48/5201	https://dblp.org/rec/conf/arcs/Fechner10

@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,session,Organizers,,,,pars2010.txt
+1,2010,talk,Organizing committee,Jörg Keller (organizer),Organizers,,pars2010.txt
+1,2010,session,Papers,,,,pars2010.txt
+1,2010,paper,Improving Bitonic Sorting by Wire Elimination,Moritz Mühlenthaler; Rolf Wanka,Papers,,pars2010.txt
+1,2010,paper,Parallel Join Processing on Graphics Processors for the Resource Description Framework,Juerg Senn,Papers,,pars2010.txt
+1,2010,paper,Modeling Data Distribution for Two-Phase Flow Problems by Weighted Graphs,Oliver Fortmeier; Timo Henrich; H. Martin Bücker,Papers,,pars2010.txt
+1,2010,paper,Distributed Vision Graph Update in Mobile Vision Networks,Michael Wittke; Jörg Hähner,Papers,,pars2010.txt
+1,2010,paper,Routing Based on Evolved Agents,Patrick Ediger; Rolf Hoffmann,Papers,,pars2010.txt
+1,2010,paper,A Block Device Driver for Parallel and Fault-tolerant Storage,Olof-Joachim Frahm; Peter Sobe,Papers,,pars2010.txt
+1,2010,paper,Concepts and Experiments for Optimizing Wide-Input Streaming CRC Circuits,Andreas C. Döring,Papers,,pars2010.txt
+1,2010,paper,Operating System Processor Scheduler Design for Future Chip Multiprocessor,Thomas Canhao Xu; Alexander Wei Yin; Pasi Liljeberg; Hannu Tenhunen,Papers,,pars2010.txt
+1,2010,paper,Evaluation and Refinement of a Tuning Tool for Grid Applications,Jörg Keller; Ngoc Khanh Nguyen; Wolfram Schiffmann,Papers,,pars2010.txt
+1,2010,paper,Platform-independent modeling of explicitly parallel programs,Christoph W. Kessler; Wladimir Schamai; Peter Fritzson,Papers,,pars2010.txt
+1,2010,paper,Delivering Guidance Information in Heterogeneous Systems,Fabian Nowak; Mario Kicherer; Rainer Buchty; Wolfgang Karl,Papers,,pars2010.txt
+1,2010,paper,QPACE: Energy-Efficient High Performance Computing,Sebastian Rinke; Hans Boettiger; Benjamin Krill,Papers,,pars2010.txt
+1,2010,paper,High-Level Application Design for Hybrid Computing Systems,Volker Hampel; Erik Maehle,Papers,,pars2010.txt
+1,2010,paper,A Hybrid Transport/Control Operation Triggered Architecture,Nico Moser; Stefan Hauser; Carsten Gremzow,Papers,,pars2010.txt
+1,2010,paper,Structural Aware Quantitative Interprocedural Dataflow Analysis,Carsten Gremzow; Nico Moser,Papers,,pars2010.txt
+1,2010,paper,GPU-Based Parallel Signature Scanning and Hash Generation,Bernhard Fechner,Papers,,pars2010.txt

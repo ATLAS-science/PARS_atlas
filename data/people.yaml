@@ -1,0 +1,48 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:alexander-wei-yin-dblpefxhgeg, dblp: "45/7646"}
+  - {id: name:andreas-c-doring-dblpgcxgagc, dblp: "62/6062"}
+  - {id: name:benjamin-krill-dblpbixhfig, dblp: "18/7586"}
+  - {id: name:bernhard-fechner-dblpeixfcab, dblp: "48/5201"}
+  - {id: name:carsten-gremzow-dblpebxcehi, dblp: "41/2478"}
+  - {id: name:christoph-w-kessler-dblpkxchristophwkessler, dblp: "k/ChristophWKessler"}
+  - {id: name:erik-maehle-dblpfhxehef, dblp: "57/4745"}
+  - {id: name:fabian-nowak-dblpedxgjfa, dblp: "43/6950"}
+  - {id: name:h-martin-bucker-dblpiixfgga, dblp: "88/5660"}
+  - {id: name:hannu-tenhunen-dblpgixffff, dblp: "68/5555"}
+  - {id: name:hans-boettiger-dblpddxjiag, dblp: "33/9806"}
+  - {id: name:jorg-hahner-dblpejxefid, dblp: "49/4583"}
+  - {id: name:jorg-keller-dblpkxjorgkellerb, dblp: "k/JorgKeller1"}
+  - {id: name:juerg-senn-dblpaixjiah, dblp: "08/9807"}
+  - {id: name:mario-kicherer-dblpgexgah, dblp: "64/607"}
+  - {id: name:michael-wittke-dblpfhxjeg, dblp: "57/946"}
+  - {id: name:moritz-muhlenthaler-dblphjxjiah, dblp: "79/9807"}
+  - {id: name:ngoc-khanh-nguyen-dblphfxjiagyc, dblp: "75/9806-2"}
+  - {id: name:nico-moser-dblpiexjiag, dblp: "84/9806"}
+  - {id: name:oliver-fortmeier-dblpccxicdj, dblp: "22/8239"}
+  - {id: name:olof-joachim-frahm-dblpgbxjiag, dblp: "61/9806"}
+  - {id: name:pasi-liljeberg-dblpccxgga, dblp: "22/660"}
+  - {id: name:patrick-ediger-dblpghxgcha, dblp: "67/6270"}
+  - {id: name:peter-fritzson-dblpfxpeterfritzson, dblp: "f/PeterFritzson"}
+  - {id: name:peter-sobe-dblpcixbcej, dblp: "28/1249"}
+  - {id: name:rainer-buchty-dblpfbxgegd, dblp: "51/6463"}
+  - {id: name:rolf-hoffmann-dblpfdxggg, dblp: "53/666"}
+  - {id: name:rolf-wanka-dblpwxrolfwanka, dblp: "w/RolfWanka"}
+  - {id: name:sebastian-rinke-dblpjdxjiag, dblp: "93/9806"}
+  - {id: name:stefan-hauser-dblpfaxhjgd, dblp: "50/7963"}
+  - {id: name:thomas-canhao-xu-dblpadxieaf, dblp: "03/8405"}
+  - {id: name:timo-henrich-dblpjcxjiaf, dblp: "92/9805"}
+  - {id: name:volker-hampel-dblpaexcbgh, dblp: "04/2167"}
+  - {id: name:wladimir-schamai-dblpajxijdd, dblp: "09/8933"}
+  - {id: name:wolfgang-karl-dblpfcxghbh, dblp: "52/6717"}
+  - {id: name:wolfram-schiffmann-dblpsxwolframschiffmann, dblp: "s/WolframSchiffmann"}
