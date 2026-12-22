@@ -1,0 +1,22 @@
+# PARS 2010 (23rd PARS), held with ARCS 2010
+# source: https://dblp.org/db/conf/arcs/arcs2010w.html; https://dblp.org/rec/conf/arcs/MuhlenthalerW10; https://dblp.org/rec/conf/arcs/Senn10; https://dblp.org/rec/conf/arcs/FortmeierHB10; https://dblp.org/rec/conf/arcs/WittkeH10; https://dblp.org/rec/conf/arcs/EdigerH10; https://dblp.org/rec/conf/arcs/FrahmS10; https://dblp.org/rec/conf/arcs/Doring10; https://dblp.org/rec/conf/arcs/XuYLT10; https://dblp.org/rec/conf/arcs/KellerNS10; https://dblp.org/rec/conf/arcs/KesslerSF10; https://dblp.org/rec/conf/arcs/NowakKBK10; https://dblp.org/rec/conf/arcs/RinkeBK10; https://dblp.org/rec/conf/arcs/HampelM10; https://dblp.org/rec/conf/arcs/MoserHG10; https://dblp.org/rec/conf/arcs/GremzowM10; https://dblp.org/rec/conf/arcs/Fechner10 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jörg Keller {Jörg Keller Dblpkxjorgkellerb} [organizer]
+@session Papers | 
+Improving Bitonic Sorting by Wire Elimination | Moritz Mühlenthaler {Moritz Mühlenthaler Dblphjxjiah}; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka}
+Parallel Join Processing on Graphics Processors for the Resource Description Framework | Juerg Senn {Juerg Senn Dblpaixjiah}
+Modeling Data Distribution for Two-Phase Flow Problems by Weighted Graphs | Oliver Fortmeier {Oliver Fortmeier Dblpccxicdj}; Timo Henrich {Timo Henrich Dblpjcxjiaf}; H. Martin Bücker {H. Martin Bücker Dblpiixfgga}
+Distributed Vision Graph Update in Mobile Vision Networks | Michael Wittke {Michael Wittke Dblpfhxjeg}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Routing Based on Evolved Agents | Patrick Ediger {Patrick Ediger Dblpghxgcha}; Rolf Hoffmann {Rolf Hoffmann Dblpfdxggg}
+A Block Device Driver for Parallel and Fault-tolerant Storage | Olof-Joachim Frahm {Olof-Joachim Frahm Dblpgbxjiag}; Peter Sobe {Peter Sobe Dblpcixbcej}
+Concepts and Experiments for Optimizing Wide-Input Streaming CRC Circuits | Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}
+Operating System Processor Scheduler Design for Future Chip Multiprocessor | Thomas Canhao Xu {Thomas Canhao Xu Dblpadxieaf}; Alexander Wei Yin {Alexander Wei Yin Dblpefxhgeg}; Pasi Liljeberg {Pasi Liljeberg Dblpccxgga}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Evaluation and Refinement of a Tuning Tool for Grid Applications | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Ngoc Khanh Nguyen {Ngoc Khanh Nguyen Dblphfxjiagyc}; Wolfram Schiffmann {Wolfram Schiffmann Dblpsxwolframschiffmann}
+Platform-independent modeling of explicitly parallel programs | Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}; Wladimir Schamai {Wladimir Schamai Dblpajxijdd}; Peter Fritzson {Peter Fritzson Dblpfxpeterfritzson}
+Delivering Guidance Information in Heterogeneous Systems | Fabian Nowak {Fabian Nowak Dblpedxgjfa}; Mario Kicherer {Mario Kicherer Dblpgexgah}; Rainer Buchty {Rainer Buchty Dblpfbxgegd}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+QPACE: Energy-Efficient High Performance Computing | Sebastian Rinke {Sebastian Rinke Dblpjdxjiag}; Hans Boettiger {Hans Boettiger Dblpddxjiag}; Benjamin Krill {Benjamin Krill Dblpbixhfig}
+High-Level Application Design for Hybrid Computing Systems | Volker Hampel {Volker Hampel Dblpaexcbgh}; Erik Maehle {Erik Maehle Dblpfhxehef}
+A Hybrid Transport/Control Operation Triggered Architecture | Nico Moser {Nico Moser Dblpiexjiag}; Stefan Hauser {Stefan Hauser Dblpfaxhjgd}; Carsten Gremzow {Carsten Gremzow Dblpebxcehi}
+Structural Aware Quantitative Interprocedural Dataflow Analysis | Carsten Gremzow {Carsten Gremzow Dblpebxcehi}; Nico Moser {Nico Moser Dblpiexjiag}
+GPU-Based Parallel Signature Scanning and Hash Generation | Bernhard Fechner {Bernhard Fechner Dblpeixfcab}
